@@ -1,6 +1,6 @@
 # Improvement Plan
 
-The improvement plan for the next releases
+The feature plan for the next releases
 
 ## V1.1
 * Choix images (icône : emoji/import image/appareil photo)
@@ -16,3 +16,10 @@ The improvement plan for the next releases
 ## V3.0
 * Ajout page communauté (nécessite connexion Internet sur cette page uniquement)
 * Ajout de communauté partagé, "boutique" de catégories. Propositions d'éléments les mieux notés par la communauté...
+
+## Other feature
+
+* Case Adresse ou URL (lien recette/rando/adresse resto,...)
+* Tags perso en plus de l'état d'avancement
+* Déplacement haut/bas categ/élém
+* Choix de format Export
